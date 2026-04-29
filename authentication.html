@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<%
+    String message = (String) session.getAttribute("message");
+    if (message == null) message = "";
+%>
+<html>
+<head>
+   <title>Enterprise System - User Authentication</title>
+   <meta charset="utf-8" />
+   <style>
+        body {background-color: black; font-family: Arial; text-align: center;}
+        h1 {color:red; font-size:28pt;}
+        h2 {color:cyan; font-size:24pt;}
+        input[type="submit"] {color:lime;}
+        input[type="reset"] {color:red;}
+        input[type="text"], input[type="password"] {
+            font-size: 16pt;
+            padding: 5px;
+            margin: 10px;
+            border: 1px solid black;
+            box-shadow: 5px 5px 5px 2px black;
+            width: 250px;
+        }
+        label {color: white; font-size: 14pt;}
+        p {color:white; font-size:13pt;}
+        .highlight {color:red;}
+        .main {color:white;}
+        hr {border: 1px solid gray; width: 80%;}
+    </style>
+</head>
+<body>
+   <h1>Welcome to the Enterprise System</h1>
+   <h2>User Login Portal</h2>
+   <hr>
+   <p class="main">
+       Please enter your <span class="highlight">username</span> and <span class="highlight">password</span> below to log in and access the system.
+   </p>
+
+   <form action="/project4/authentication" method="post">
+       <label for="username">Username:</label><br>
+       <input type="text" id="username" name="username" required /><br>
+
+       <label for="password">Password:</label><br>
+       <input type="password" id="password" name="password" required /><br><br>
+
+       <input type="submit" value="Login" />
+   </form>
+</body>
+</html>

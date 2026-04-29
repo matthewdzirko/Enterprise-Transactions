@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<%
+    String message = (String) session.getAttribute("message");
+    if (message == null) message = "";
+%>
+<html>
+<head>
+   <title>Project 4 Enterprise System - Error Page</title>
+   <meta charset="utf-8" />
+   <style>
+        body {background-color: black; font-family: Arial; text-align: center;}
+        h1 {color:red; font-size:28pt;}
+        h2 {color:cyan; font-size:24pt;}
+        p {color:white; font-size:13pt;}
+        .main {color:white;}
+        .highlight {color:red;}
+        hr {border: 1px solid gray; width: 80%;}
+    </style>
+</head>
+<body>
+   <h1>Welcome to the Enterprise System</h1>
+   <h2>You have inputed invalid credentials</h2>
+   <hr>
+   <p class="main">
+       ERROR <span class="highlight">ERROR</span>.
+   </p>
+
+  
+</body>
+</html>
